@@ -45,7 +45,7 @@
     "angular-eslint": "^22.5.0",
     "cypress": "16.2.1",
     "diff": "^9.0.0",
-    "eslint": "^10.8.0",
+    "eslint": "^10.17.0",
     "glob-parent": "^6.0.2",
     "@fomantic/gulp-concat-css": "^5.0.0",
     "jasmine-core": "~7.0.2",
